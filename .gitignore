@@ -1,0 +1,43 @@
+# Reference clones (third-party repositories, not part of this codebase)
+_reference-repos/
+
+# Dependencies and build output
+node_modules/
+vendor/
+learmy-app/public/build/
+learmy-app/public/hot
+learmy-app/public/storage
+
+# Environment and secrets
+.env
+.env.backup
+.env.production
+auth.json
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.log
+
+# Laravel runtime caches
+learmy-app/bootstrap/cache/*
+!learmy-app/bootstrap/cache/.gitignore
+learmy-app/storage/app/public/*
+!learmy-app/storage/app/public/.gitignore
+learmy-app/storage/framework/cache/data/*
+learmy-app/storage/framework/sessions/*
+learmy-app/storage/framework/views/*
+learmy-app/storage/logs/*
+!learmy-app/storage/logs/.gitignore
+
+# Tooling / editors
+.claude/
+.codex/
+.cursor/
+.idea/
+.vscode/
+.zed/
+.DS_Store
+.phpunit.result.cache
+.phpunit.cache
+.phpactor.json
